@@ -1,0 +1,404 @@
+@font-face {
+  font-display: swap;
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  src: url('./fonts/inter-v20-latin-300.woff2')
+}
+ 
+@font-face {
+  font-display: swap;
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  src: url('./fonts/inter-v20-latin-500.woff2')
+}
+ 
+@font-face {
+  font-display: swap;
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  src: url('./fonts/inter-v20-latin-600.woff2')
+}
+ 
+@font-face {
+  font-display: swap;
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  src: url('./fonts/inter-v20-latin-700.woff2')
+}
+ 
+@font-face {
+  font-display: swap;
+  font-family: 'Barlow Semi Condensed';
+  font-style: normal;
+  font-weight: 500;
+  src: url('./fonts/barlow-semi-condensed-v16-latin-500.woff2')
+}
+ 
+@font-face {
+  font-display: swap;
+  font-family: 'Barlow Semi Condensed';
+  font-style: normal;
+  font-weight: 700;
+  src: url('./fonts/barlow-semi-condensed-v16-latin-700.woff2')
+}
+ 
+@font-face {
+  font-display: swap;
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 500;
+  src: url('./fonts/playfair-display-v40-latin-500.woff2')
+}
+ 
+@font-face {
+  font-display: swap;
+  font-family: 'Baskervville';
+  font-style: normal;
+  font-weight: 400;
+  src: url('./fonts/baskervville-v20-latin-regular.woff2')
+}
+ 
+@font-face {
+  font-display: swap;
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-weight: 700;
+  src: url('./fonts/barlow-condensed-v13-latin-700.woff2')
+}
+ 
+@font-face {
+    font-family: 'Archivo ExtraCondensed';
+    src: url('./fonts/ArchivoExtraCondensed-Bold.eot');
+    src: url('./fonts/ArchivoExtraCondensed-Bold.eot?#iefix') format('embedded-opentype'),
+        url('./fonts/ArchivoExtraCondensed-Bold.woff2') format('woff2'),
+        url('./fonts/ArchivoExtraCondensed-Bold.woff') format('woff'),
+        url('./fonts/ArchivoExtraCondensed-Bold.ttf') format('truetype'),
+        url('./fonts/ArchivoExtraCondensed-Bold.svg#ArchivoExtraCondensed-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Archivo ExtraCondensed';
+    src: url('./fonts/ArchivoExtraCondensed-Light.eot');
+    src: url('./fonts/ArchivoExtraCondensed-Light.eot?#iefix') format('embedded-opentype'),
+        url('./fonts/ArchivoExtraCondensed-Light.woff2') format('woff2'),
+        url('./fonts/ArchivoExtraCondensed-Light.woff') format('woff'),
+        url('./fonts/ArchivoExtraCondensed-Light.ttf') format('truetype'),
+        url('./fonts/ArchivoExtraCondensed-Light.svg#ArchivoExtraCondensed-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Archivo ExtraCondensed';
+    src: url('./fonts/ArchivoExtraCondensed-ExtraBold.eot');
+    src: url('./fonts/ArchivoExtraCondensed-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('./fonts/ArchivoExtraCondensed-ExtraBold.woff2') format('woff2'),
+        url('./fonts/ArchivoExtraCondensed-ExtraBold.woff') format('woff'),
+        url('./fonts/ArchivoExtraCondensed-ExtraBold.ttf') format('truetype'),
+        url('./fonts/ArchivoExtraCondensed-ExtraBold.svg#ArchivoExtraCondensed-ExtraBold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Archivo ExtraCondensed';
+    src: url('./fonts/ArchivoExtraCondensed-SemiBold.eot');
+    src: url('./fonts/ArchivoExtraCondensed-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('./fonts/ArchivoExtraCondensed-SemiBold.woff2') format('woff2'),
+        url('./fonts/ArchivoExtraCondensed-SemiBold.woff') format('woff'),
+        url('./fonts/ArchivoExtraCondensed-SemiBold.ttf') format('truetype'),
+        url('./fonts/ArchivoExtraCondensed-SemiBold.svg#ArchivoExtraCondensed-SemiBold') format('svg');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Archivo ExtraCondensed';
+    src: url('./fonts/ArchivoExtraCondensed-Medium.eot');
+    src: url('./fonts/ArchivoExtraCondensed-Medium.eot?#iefix') format('embedded-opentype'),
+        url('./fonts/ArchivoExtraCondensed-Medium.woff2') format('woff2'),
+        url('./fonts/ArchivoExtraCondensed-Medium.woff') format('woff'),
+        url('./fonts/ArchivoExtraCondensed-Medium.ttf') format('truetype'),
+        url('./fonts/ArchivoExtraCondensed-Medium.svg#ArchivoExtraCondensed-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+.yourcase-sec{
+    background: url(./backg.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+ .sub-heading{
+    color: #f99e1c;
+    font-size: 40px;
+    font-style: italic;
+    font-weight: 200;
+    font-family: 'Baskervville';
+    line-height: 1.5;
+    letter-spacing: -1.6px;
+    margin:0 0 58px 0;
+    text-transform:capitalize;
+    text-align: left;
+    text-align: center;
+
+}
+.txt-heading{
+    color: #ffffff;
+    font-size: 60px;
+    font-weight: 800;
+    font-family: 'Archivo ExtraCondensed';
+    line-height: 1;
+    letter-spacing: 0px;
+    margin: 0 0 36px 0;
+    text-transform:uppercase;
+    text-align: center;
+}
+.exp-cnt{
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin: 0 0 105px 0;
+}
+.exp-lft{
+    width: 40%;
+    text-align: center;
+}
+.exp-rt{
+    width: 52%;
+    gap: 55px;
+}
+.exp-rt p{
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #FFF;
+    letter-spacing: 0px;
+    line-height: 1.8;
+}
+.p-gap{
+    margin-bottom: 60px;
+}
+.yourcase-sec h3{
+    text-align: center;
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 600;
+    font-family: 'Archivo ExtraCondensed';
+    line-height: 1;
+    letter-spacing: 0px;
+    margin:0 0 50px 0;
+    text-transform:uppercase;
+}
+.profile{
+    width: 68.2%;
+    margin: 0 auto;
+}
+.prfl-in{
+    display: flex;
+    justify-content: space-between;
+    background-color: #144629;
+    border: 20px solid #0f3a21;
+    border-bottom: none;
+}
+.prfl-img{
+    padding: 51px 0 0 0 ;
+    margin-left: -7px;
+}
+.prfl-img img{
+    width: 100%;
+    display: block;
+}
+.prfl-name h1{
+    color: #ffffff;
+    font-size: 100px;
+    font-weight: 600;
+    font-family: 'Archivo ExtraCondensed';
+    line-height: 1;
+    letter-spacing: -2px;
+    margin:59px 109px 30px 0;
+    text-transform:uppercase;
+}
+.prfl-name strong{
+     color: transparent;               
+  -webkit-text-stroke: 2px #ffffff; 
+  text-stroke: 2px #ffffff;
+  display: block;
+}
+.prfl-name a{
+    font-size: 26px;
+    font-family: 'Inter';
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0;
+    color:  #f09812;
+    display: inline-block;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+}
+.prfl-name{
+    text-align: start;
+}
+.img-c{
+    margin-top: -50px;
+    width: 458px;
+    text-align: center;
+    position: relative;
+}
+.img-c::before{
+    position: absolute;
+    content: "";
+    width: 178px;
+    height: 2px;
+    top: 47px;
+    bottom: 0;
+    left: 1px;
+    right: 0;
+    background-color: #f99e1c;
+}
+.img-c::after{
+    position: absolute;
+    content: "";
+    width: 593px;
+    height: 2px;
+    top: 47px;
+    bottom: 0;
+    left: 279px;
+    right: 0;
+    background-color: #f99e1c;
+}
+/*  */
+.prsnl-injr-sec{
+    background-color: #03130c;
+    padding: 100px 0;
+}
+.prsnl-injr-sec p{
+    font-size: 20px;
+    font-family: 'Inter';
+    font-weight: 600;
+    letter-spacing: 0;
+    line-height: 1.8;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.wreck-blk{
+    display: flex;
+    justify-content: space-between;
+}
+.wreck-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+.wreck-item h5{
+    font-size: 28px;
+    font-family: 'Inter 18pt';
+    font-weight: 600;
+    letter-spacing: 0;
+    line-height: 1.2;
+    text-transform: capitalize;
+    color: #ffffff;
+    text-align: center;
+    /* margin: 30px 0; */
+}
+.wreck-img{
+    width: 34.5%;
+    background-color: #f09812;
+    border-radius: 50%;
+    position: relative;
+    outline: 3px solid #f09812;
+    outline-offset: 5px;
+}
+.wreck-img:hover{
+    background-color: #1a6347;
+}
+.wreck-img::before{
+    position: absolute;
+    content: "";
+    width: 142px;
+    height: 5px;
+    top: 0;
+    bottom: 0;
+    left: 147px;
+    margin: auto;
+    background-color: #1a6347;
+}
+.wreck-img img{
+    width: 100%;
+    display: block;
+}
+.top{
+    padding: 129px 0 0 0;
+}
+
+.wreck-item:last-child .wreck-img::before {
+    width: 46px;  
+}
+.wreck-item:last-child .wreck-img::after{
+    position: absolute;
+    content: "";
+    width: 20px;
+    height: 20px;
+    top: 45px;
+    bottom: 0;
+    left: 190px;
+    border-radius: 50%;
+    background-color: #1a6347;
+}
+.fst-itm{
+    position: relative;
+}
+.fst-itm::before {
+    position: absolute;
+    content: "";
+    width: 20px;
+    height: 20px;
+    top: 174px;
+    bottom: 0;
+    left: 8px;
+    border-radius: 50%;
+    background-color: #1a6347;
+}
+.fst-itm::after {
+    position: absolute;
+    content: "";
+    width: 60px;
+    height: 5px;
+    top: 182px;
+    bottom: 0;
+    left: 20px;
+    background-color: #1a6347;
+}
+.top-2{
+    margin-bottom: 65px;
+}
+.bottom{
+    margin: 28px 0 0 0;
+}
+.top-1{
+    margin-bottom: 31px;
+}
